@@ -73,7 +73,7 @@ Generate ONLY the HTML code, nothing else. Start with <!DOCTYPE html>"""
         temperature=0.3
     )
     
-    html_code = chat_completion.choices.message.content.strip()
+    html_code = chat_completion.choices[0].message.content.strip()
     
     # Remove markdown code blocks if present
     backticks = "```"
